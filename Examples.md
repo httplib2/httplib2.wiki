@@ -34,6 +34,7 @@ The first request will be cached and since this is a request to bitworking.org i
 ### Forms
 
 Below is an example of using `httplib2` to submit a form. Note that we have to use the `urlencode()` function from `urllib` to encode the data before using it as the POST body.
+
     >>> from httplib2 import Http
     >>> from urllib import urlencode
     >>> h = Http()
