@@ -8,6 +8,7 @@ httplib2-dev mailing list.
 
 # Details
 
+```python
     class HttpAsync:
       def __init__(self, cache, onerror_cb, server_initiated_cb):
         pass
@@ -26,4 +27,4 @@ httplib2-dev mailing list.
         takes in 3 lists as would be returned from select.select().
         """
         pass
-      
+```
