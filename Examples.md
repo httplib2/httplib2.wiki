@@ -11,6 +11,7 @@ The 'content' is the content retrieved from the URL. The content is already deco
 ### Authentication
 
 To PUT some content to a server that uses SSL and Basic authentication:
+
     import httplib2
     h = httplib2.Http(".cache")
     h.add_credentials('name', 'password')
